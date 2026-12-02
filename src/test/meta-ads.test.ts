@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { allowedAccounts, parseClientAccounts, tokenFor } from "@/features/meta-ads/access";
+import { createUnlockToken, isUnlockToken, UNLOCK_SECONDS } from "@/features/meta-ads/unlock";
 import { toCampaigns, toDaily, toTopAds, toTotals } from "@/features/meta-ads/report";
 
 const actions = (values: Record<string, number>) =>
@@ -64,5 +65,18 @@ describe("hak akses Meta Ads", () => {
   it("client hanya melihat akunnya sendiri", () => {
     expect(allowedAccounts(config, "bestkids")).toEqual(["act_2"]);
     expect(allowedAccounts(config, "kopi-senja")).toEqual([]);
+  });
+});
+
+describe("kunci admin Meta Ads", () => {
+  const password = "kata-sandi-uji-panjang";
+  const token = createUnlockToken(password, 0);
+
+  it("hanya menerima token asli yang belum kedaluwarsa", () => {
+    expect(isUnlockToken(token, password, 1)).toBe(true);
+    expect(isUnlockToken(token, password, UNLOCK_SECONDS * 1000 + 1)).toBe(false);
+    expect(isUnlockToken(token, "kata-sandi-lain-panjang", 1)).toBe(false);
+    expect(isUnlockToken(`9999999999999.${token.split(".")[1]}`, password, 1)).toBe(false);
+    expect(isUnlockToken(undefined, password, 1)).toBe(false);
   });
 });
