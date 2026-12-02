@@ -34,6 +34,7 @@ import demoData from "@/demo/data.json";
 import { PlanView, type Submission } from "@/demo/plan-view";
 import { ADMIN_ACCOUNT, ADMIN_SESSION_KEY } from "@/demo/session";
 import { deleteAsset, type Asset } from "@/demo/assets";
+import { MetaAdsLive } from "@/features/meta-ads/components/meta-ads-live";
 import { ConfirmDelete } from "@/demo/confirm-delete";
 import { PreviewAdmin, type PreviewUpdate } from "@/demo/preview-admin";
 import {
@@ -1295,7 +1296,12 @@ export function DemoDashboard() {
                                 onDelete={deleteItem}
                             />
                         )}
-                        {section === "Meta Ads" && <MetaAdsView ads={demoData.metaAds} onShowDetails={showDetails} />}
+                        {section === "Meta Ads" && (
+                            <MetaAdsLive
+                                onShowDetails={showDetails}
+                                fallback={<MetaAdsView ads={demoData.metaAds} onShowDetails={showDetails} />}
+                            />
+                        )}
                         {section === "Pengaturan" && (
                             <section className="max-w-3xl rounded-2xl border bg-card p-5 shadow-card md:p-7">
                                 <div className="flex items-start gap-4">
