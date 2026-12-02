@@ -1,0 +1,16 @@
+export const ACTIVITY_LABELS: Record<string, string> = {
+  item_created: "membuat konten",
+  item_updated: "mengubah konten",
+  brief_submitted: "mengirim brief untuk direview",
+  brief_updated: "mengubah brief; menunggu review ulang",
+  brief_approved: "menyetujui brief",
+  brief_revision_requested: "meminta revisi brief",
+  brief_approval_undone: "mengurungkan persetujuan brief",
+  production_started: "memulai produksi",
+  production_status_changed: "mengubah status produksi",
+  item_cancelled: "membatalkan konten",
+  commented: "menulis komentar",
+  plan_created: "membuat plan",
+  plan_sent: "mengirim plan",
+  member_joined: "bergabung",
+};

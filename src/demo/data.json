@@ -1,0 +1,558 @@
+{
+  "viewer": {
+    "name": "Andrea Suryatanaya",
+    "role": "Admin Haltev",
+    "initials": "AS"
+  },
+  "clients": [
+    {
+      "id": "bestkids",
+      "name": "Bestkids",
+      "category": "Edukasi anak",
+      "contact": "Nadia Putri",
+      "email": "nadia@bestkids.id",
+      "status": "Aktif",
+      "accent": "from-orange-400 to-rose-400"
+    },
+    {
+      "id": "kopi-senja",
+      "name": "Kopi Senja",
+      "category": "Food & beverage",
+      "contact": "Raka Pratama",
+      "email": "raka@kopisenja.id",
+      "status": "Aktif",
+      "accent": "from-amber-500 to-orange-700"
+    },
+    {
+      "id": "ruang-tumbuh",
+      "name": "Ruang Tumbuh",
+      "category": "Wellness",
+      "contact": "Maya Larasati",
+      "email": "maya@ruangtumbuh.id",
+      "status": "Aktif",
+      "accent": "from-emerald-400 to-teal-700"
+    }
+  ],
+  "plans": [
+    {
+      "id": "plan-bestkids",
+      "clientId": "bestkids",
+      "title": "Content Plan November–Desember",
+      "period": "23 Nov – 21 Des 2026",
+      "periodStart": "2026-11-23",
+      "periodEnd": "2026-12-21",
+      "status": "Menunggu review",
+      "count": 20,
+      "progress": 65
+    },
+    {
+      "id": "plan-kopi",
+      "clientId": "kopi-senja",
+      "title": "Holiday Season: Cerita di Setiap Cangkir",
+      "period": "1 – 31 Des 2026",
+      "periodStart": "2026-12-01",
+      "periodEnd": "2026-12-31",
+      "status": "Menunggu review",
+      "count": 16,
+      "progress": 28
+    },
+    {
+      "id": "plan-ruang",
+      "clientId": "ruang-tumbuh",
+      "title": "Jeda Sejenak, Tumbuh Kembali",
+      "period": "1 – 31 Des 2026",
+      "periodStart": "2026-12-01",
+      "periodEnd": "2026-12-31",
+      "status": "Draft",
+      "count": 12,
+      "progress": 12
+    },
+    {
+      "id": "plan-bestkids-jan",
+      "clientId": "bestkids",
+      "title": "Little Learners, Big Milestones",
+      "period": "1 – 31 Jan 2027",
+      "periodStart": "2027-01-01",
+      "periodEnd": "2027-01-31",
+      "status": "Draft",
+      "count": 16,
+      "progress": 8
+    }
+  ],
+  "items": [
+    {
+      "id": "c1",
+      "clientId": "bestkids",
+      "planId": "plan-bestkids",
+      "date": "2026-12-02",
+      "time": "18.30",
+      "title": "5 Cara Seru Belajar Phonics di Rumah",
+      "format": "Carousel",
+      "pillar": "Education",
+      "status": "Menunggu review",
+      "channel": "Instagram"
+    },
+    {
+      "id": "c2",
+      "clientId": "kopi-senja",
+      "planId": "plan-kopi",
+      "date": "2026-12-03",
+      "time": "19.00",
+      "title": "Ritual Sore: Kopi, Hujan, dan Kamu",
+      "format": "Reels",
+      "pillar": "Brand story",
+      "status": "Menunggu review",
+      "channel": "Instagram · TikTok"
+    },
+    {
+      "id": "c3",
+      "clientId": "ruang-tumbuh",
+      "planId": "plan-ruang",
+      "date": "2026-12-04",
+      "time": "12.00",
+      "title": "Checklist istirahat tanpa rasa bersalah",
+      "format": "Static",
+      "pillar": "Wellness",
+      "status": "Menunggu review",
+      "channel": "Instagram"
+    },
+    {
+      "id": "c4",
+      "clientId": "bestkids",
+      "planId": "plan-bestkids",
+      "date": "2026-12-05",
+      "time": "18.30",
+      "title": "Behind the scenes: kelas membaca",
+      "format": "Reels",
+      "pillar": "Community",
+      "status": "Menunggu review",
+      "channel": "Instagram · Facebook"
+    },
+    {
+      "id": "c5",
+      "clientId": "kopi-senja",
+      "planId": "plan-kopi",
+      "date": "2026-12-06",
+      "time": "10.00",
+      "title": "Kenalan dengan biji Gayo",
+      "format": "Carousel",
+      "pillar": "Product",
+      "status": "Draft",
+      "channel": "Instagram"
+    },
+    {
+      "id": "c6",
+      "clientId": "ruang-tumbuh",
+      "planId": "plan-ruang",
+      "date": "2026-12-08",
+      "time": "19.30",
+      "title": "Latihan napas 60 detik",
+      "format": "Reels",
+      "pillar": "Education",
+      "status": "Menunggu review",
+      "channel": "Instagram · TikTok"
+    },
+    {
+      "id": "c7",
+      "clientId": "bestkids",
+      "planId": "plan-bestkids",
+      "date": "2026-12-09",
+      "time": "18.30",
+      "title": "Same 4 Letters, 5 Different Sounds",
+      "format": "Carousel",
+      "pillar": "Education",
+      "status": "Menunggu review",
+      "channel": "Instagram · Facebook"
+    },
+    {
+      "id": "c8",
+      "clientId": "kopi-senja",
+      "planId": "plan-kopi",
+      "date": "2026-12-11",
+      "time": "18.00",
+      "title": "Menu seasonal: cinnamon cloud latte",
+      "format": "Static",
+      "pillar": "Product",
+      "status": "Menunggu review",
+      "channel": "Instagram"
+    },
+    {
+      "id": "c9",
+      "clientId": "ruang-tumbuh",
+      "planId": "plan-ruang",
+      "date": "2026-12-13",
+      "time": "10.00",
+      "title": "Mitos dan fakta tentang journaling",
+      "format": "Carousel",
+      "pillar": "Education",
+      "status": "Menunggu review",
+      "channel": "Instagram"
+    },
+    {
+      "id": "c10",
+      "clientId": "bestkids",
+      "planId": "plan-bestkids",
+      "date": "2026-12-15",
+      "time": "18.30",
+      "title": "Cerita orang tua: langkah kecil, bangga besar",
+      "format": "Reels",
+      "pillar": "Trust",
+      "status": "Menunggu review",
+      "channel": "Instagram · Facebook"
+    },
+    {
+      "id": "c11",
+      "clientId": "kopi-senja",
+      "planId": "plan-kopi",
+      "date": "2026-12-18",
+      "time": "19.00",
+      "title": "Hadiah kecil untuk teman ngopi",
+      "format": "Story",
+      "pillar": "Engagement",
+      "status": "Draft",
+      "channel": "Instagram"
+    },
+    {
+      "id": "c12",
+      "clientId": "ruang-tumbuh",
+      "planId": "plan-ruang",
+      "date": "2026-12-20",
+      "time": "19.30",
+      "title": "Tahun baru, niat yang lebih lembut",
+      "format": "Static",
+      "pillar": "Community",
+      "status": "Menunggu review",
+      "channel": "Instagram"
+    }
+  ],
+  "team": [
+    {
+      "name": "Andrea Suryatanaya",
+      "email": "andrea@haltev.id",
+      "role": "Admin Haltev",
+      "client": "Semua client",
+      "initials": "AS"
+    },
+    {
+      "name": "Nadia Putri",
+      "email": "nadia@bestkids.id",
+      "role": "Owner",
+      "client": "Bestkids",
+      "initials": "NP"
+    },
+    {
+      "name": "Dimas Arya",
+      "email": "dimas@haltev.id",
+      "role": "Content Strategist",
+      "client": "Bestkids · Kopi Senja",
+      "initials": "DA"
+    },
+    {
+      "name": "Raka Pratama",
+      "email": "raka@kopisenja.id",
+      "role": "Owner",
+      "client": "Kopi Senja",
+      "initials": "RP"
+    },
+    {
+      "name": "Maya Larasati",
+      "email": "maya@ruangtumbuh.id",
+      "role": "Owner",
+      "client": "Ruang Tumbuh",
+      "initials": "ML"
+    }
+  ],
+  "activity": [
+    {
+      "title": "Nadia menyetujui brief",
+      "detail": "5 Cara Seru Belajar Phonics di Rumah · Bestkids",
+      "when": "12 menit lalu",
+      "initials": "NP"
+    },
+    {
+      "title": "Dimas memperbarui content plan",
+      "detail": "Holiday Season · Kopi Senja",
+      "when": "48 menit lalu",
+      "initials": "DA"
+    },
+    {
+      "title": "Maya memberi komentar",
+      "detail": "Latihan napas 60 detik · Ruang Tumbuh",
+      "when": "2 jam lalu",
+      "initials": "ML"
+    }
+  ],
+  "metaAds": {
+    "accountName": "Haltev Studio Ads",
+    "accountId": "act_10481048",
+    "currency": "IDR",
+    "period": "1–30 November 2026",
+    "summary": {
+      "spend": 12850000,
+      "impressions": 1200400,
+      "reach": 724300,
+      "clicks": 24860,
+      "ctr": 2.07,
+      "cpc": 517,
+      "results": 1376,
+      "costPerResult": 9339,
+      "roas": 4.8
+    },
+    "daily": [
+      {
+        "day": "24 Nov",
+        "spend": 1520000,
+        "results": 112
+      },
+      {
+        "day": "25 Nov",
+        "spend": 1640000,
+        "results": 128
+      },
+      {
+        "day": "26 Nov",
+        "spend": 1380000,
+        "results": 105
+      },
+      {
+        "day": "27 Nov",
+        "spend": 1810000,
+        "results": 156
+      },
+      {
+        "day": "28 Nov",
+        "spend": 1960000,
+        "results": 184
+      },
+      {
+        "day": "29 Nov",
+        "spend": 2210000,
+        "results": 207
+      },
+      {
+        "day": "30 Nov",
+        "spend": 2330000,
+        "results": 228
+      }
+    ],
+    "campaigns": [
+      {
+        "name": "Conversion · Promo Akhir Tahun",
+        "objective": "Sales",
+        "status": "Aktif",
+        "budget": 250000,
+        "spend": 4850000,
+        "impressions": 410200,
+        "clicks": 9840,
+        "ctr": 2.4,
+        "results": 486,
+        "costPerResult": 9979,
+        "roas": 5.2
+      },
+      {
+        "name": "Lead · Konsultasi Gratis",
+        "objective": "Leads",
+        "status": "Aktif",
+        "budget": 180000,
+        "spend": 3920000,
+        "impressions": 382100,
+        "clicks": 8620,
+        "ctr": 2.26,
+        "results": 412,
+        "costPerResult": 9515,
+        "roas": 4.3
+      },
+      {
+        "name": "Awareness · Brand Story",
+        "objective": "Awareness",
+        "status": "Aktif",
+        "budget": 120000,
+        "spend": 2580000,
+        "impressions": 408100,
+        "clicks": 6400,
+        "ctr": 1.57,
+        "results": 282,
+        "costPerResult": 9149,
+        "roas": 3.7
+      },
+      {
+        "name": "Retargeting · Video Viewers",
+        "objective": "Sales",
+        "status": "Dijeda",
+        "budget": 90000,
+        "spend": 1500000,
+        "impressions": 168400,
+        "clicks": 3840,
+        "ctr": 2.28,
+        "results": 196,
+        "costPerResult": 7653,
+        "roas": 6.1
+      }
+    ],
+    "topAds": [
+      {
+        "name": "Promo Akhir Tahun · UGC 15 detik",
+        "campaign": "Conversion · Promo Akhir Tahun",
+        "results": 214,
+        "costPerResult": 8420,
+        "roas": 6.4,
+        "tone": "from-blue-500 to-indigo-600"
+      },
+      {
+        "name": "Testimoni Ibu Rani · Carousel",
+        "campaign": "Lead · Konsultasi Gratis",
+        "results": 172,
+        "costPerResult": 9100,
+        "roas": 5.1,
+        "tone": "from-rose-400 to-orange-500"
+      },
+      {
+        "name": "Rutinitas Belajar Anak · Reels",
+        "campaign": "Awareness · Brand Story",
+        "results": 138,
+        "costPerResult": 7340,
+        "roas": 4.8,
+        "tone": "from-teal-400 to-emerald-600"
+      }
+    ]
+  },
+  "clientMetaAds": {
+    "accountName": "Bestkids Ads",
+    "accountId": "act_20962096",
+    "currency": "IDR",
+    "period": "1–30 November 2026",
+    "summary": {
+      "spend": 3800000,
+      "impressions": 400000,
+      "reach": 246000,
+      "clicks": 7500,
+      "ctr": 1.88,
+      "cpc": 507,
+      "results": 380,
+      "costPerResult": 10000,
+      "roas": 4.3
+    },
+    "daily": [
+      {
+        "day": "24 Nov",
+        "spend": 112000,
+        "results": 10
+      },
+      {
+        "day": "25 Nov",
+        "spend": 121000,
+        "results": 12
+      },
+      {
+        "day": "26 Nov",
+        "spend": 108000,
+        "results": 9
+      },
+      {
+        "day": "27 Nov",
+        "spend": 134000,
+        "results": 13
+      },
+      {
+        "day": "28 Nov",
+        "spend": 142000,
+        "results": 15
+      },
+      {
+        "day": "29 Nov",
+        "spend": 158000,
+        "results": 17
+      },
+      {
+        "day": "30 Nov",
+        "spend": 163000,
+        "results": 18
+      }
+    ],
+    "campaigns": [
+      {
+        "name": "Pendaftaran Kelas Phonics",
+        "objective": "Leads",
+        "status": "Aktif",
+        "budget": 90000,
+        "spend": 2450000,
+        "impressions": 214000,
+        "clicks": 4710,
+        "ctr": 2.2,
+        "results": 238,
+        "costPerResult": 10294,
+        "roas": 4.6
+      },
+      {
+        "name": "Cerita Orang Tua",
+        "objective": "Awareness",
+        "status": "Aktif",
+        "budget": 50000,
+        "spend": 1350000,
+        "impressions": 186000,
+        "clicks": 2790,
+        "ctr": 1.5,
+        "results": 142,
+        "costPerResult": 9507,
+        "roas": 3.8
+      }
+    ],
+    "topAds": [
+      {
+        "name": "Trial Kelas · Video 15 detik",
+        "campaign": "Pendaftaran Kelas Phonics",
+        "results": 126,
+        "costPerResult": 9100,
+        "roas": 5.2,
+        "tone": "from-blue-500 to-indigo-600"
+      },
+      {
+        "name": "5 Cara Belajar Phonics · Carousel",
+        "campaign": "Pendaftaran Kelas Phonics",
+        "results": 88,
+        "costPerResult": 10400,
+        "roas": 4.1,
+        "tone": "from-rose-400 to-orange-500"
+      },
+      {
+        "name": "Langkah Kecil, Bangga Besar · Reels",
+        "campaign": "Cerita Orang Tua",
+        "results": 74,
+        "costPerResult": 8900,
+        "roas": 4.0,
+        "tone": "from-teal-400 to-emerald-600"
+      }
+    ]
+  },
+  "notifications": [
+    {
+      "id": "notice-client-review",
+      "clientId": "bestkids",
+      "title": "Brief menunggu persetujuan",
+      "description": "2 brief dari Haltev menunggu persetujuan kamu.",
+      "time": "10 menit lalu",
+      "read": false
+    },
+    {
+      "id": "notice-review",
+      "title": "Brief menunggu review",
+      "description": "2 brief perlu persetujuan client.",
+      "time": "10 menit lalu",
+      "read": false
+    },
+    {
+      "id": "notice-plan",
+      "title": "Content plan diperbarui",
+      "description": "Kopi Senja menambahkan jadwal konten baru.",
+      "time": "1 jam lalu",
+      "read": false
+    },
+    {
+      "id": "notice-ads",
+      "title": "Ringkasan performa tersedia",
+      "description": "Laporan Meta Ads November sudah siap dilihat.",
+      "time": "Kemarin",
+      "read": true
+    }
+  ]
+}

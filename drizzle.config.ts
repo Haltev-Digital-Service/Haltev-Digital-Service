@@ -1,0 +1,13 @@
+import { existsSync } from "node:fs";
+import { defineConfig } from "drizzle-kit";
+
+if (existsSync(".env.local")) process.loadEnvFile(".env.local");
+
+export default defineConfig({
+  dialect: "postgresql",
+  schema: "./src/db/schema/index.ts",
+  out: "./src/db/migrations",
+  dbCredentials: { url: process.env.DATABASE_URL_DIRECT ?? "" },
+  // Role Supabase (authenticated, dll.) tidak dikelola drizzle-kit.
+  entities: { roles: { provider: "supabase" } },
+});
