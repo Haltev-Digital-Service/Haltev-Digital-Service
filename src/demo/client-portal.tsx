@@ -19,6 +19,7 @@ import logo from "@/assets/haltev.png";
 import { AssetGallery } from "@/demo/asset-gallery";
 import { DetailDialog, MetaAdsView, type DetailRecord } from "@/demo/dashboard";
 import demoData from "@/demo/data.json";
+import { MetaAdsLive } from "@/features/meta-ads/components/meta-ads-live";
 import { ADMIN_SESSION_KEY, CLIENT_EMAIL_KEY } from "@/demo/session";
 import {
     PREVIEW,
@@ -536,14 +537,22 @@ function ClientWorkspace({ account }: { account: DemoAccount }) {
                                     )}
                                 </div>
                             )}
-                            {section === "Meta Ads" &&
-                                (account.clientId === "bestkids" ? (
-                                    <MetaAdsView ads={demoData.clientMetaAds} onShowDetails={setDetail} />
-                                ) : (
-                                    <p className="rounded-2xl border bg-card p-5 text-sm text-muted-foreground shadow-card">
-                                        Akun Meta Ads untuk {clientLabel} belum dihubungkan. Hubungi tim Haltev.
-                                    </p>
-                                ))}
+                            {section === "Meta Ads" && (
+                                <MetaAdsLive
+                                    key={account.clientId}
+                                    clientId={account.clientId}
+                                    onShowDetails={setDetail}
+                                    fallback={
+                                        account.clientId === "bestkids" ? (
+                                            <MetaAdsView ads={demoData.clientMetaAds} onShowDetails={setDetail} />
+                                        ) : (
+                                            <p className="rounded-2xl border bg-card p-5 text-sm text-muted-foreground shadow-card">
+                                                Akun Meta Ads untuk {clientLabel} belum dihubungkan. Hubungi tim Haltev.
+                                            </p>
+                                        )
+                                    }
+                                />
+                            )}
                             {section === "Preview Content" && (
                                 <>
                                     <p className="text-sm text-muted-foreground">
