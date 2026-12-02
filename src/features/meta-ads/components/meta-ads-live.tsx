@@ -3,7 +3,7 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { ArrowRight, CalendarDays, Filter, MessageCircle, Sparkles, Target, TrendingUp, Users } from "lucide-react";
 import type { DetailRecord } from "@/demo/dashboard";
-import { loadMetaAds, type MetaAdsResponse } from "../actions";
+import { loadMetaAds, lockMetaAds, unlockMetaAds, type MetaAdsResponse } from "../actions";
 import { RESULT_LABEL, type Campaign, type Report } from "../report";
 
 const DAY = 86_400_000;
@@ -69,6 +69,7 @@ export function MetaAdsLive({ clientId, onShowDetails, fallback }: Props) {
         <p className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900">
           <strong>Data contoh.</strong> {response.reason}
         </p>
+        {response.canUnlock && <UnlockForm onUnlocked={() => setQuery((current) => ({ ...current }))} />}
         {fallback}
       </div>
     );
@@ -126,7 +127,57 @@ export function MetaAdsLive({ clientId, onShowDetails, fallback }: Props) {
         </div>
       )}
       {!loading && response?.state === "ok" && <ReportView report={response.report} onShowDetails={onShowDetails} />}
+      {!loading && !clientId && response?.state === "ok" && response.canLock && (
+        <button
+          onClick={() => lockMetaAds().then(() => setQuery((current) => ({ ...current })))}
+          className="text-xs font-medium text-primary underline"
+        >
+          Kunci lagi data asli
+        </button>
+      )}
     </div>
+  );
+}
+
+function UnlockForm({ onUnlocked }: { onUnlocked: () => void }) {
+  const [password, setPassword] = useState("");
+  const [message, setMessage] = useState("");
+  const [busy, setBusy] = useState(false);
+
+  return (
+    <form
+      onSubmit={async (event) => {
+        event.preventDefault();
+        setBusy(true);
+        setMessage("");
+        const result = await unlockMetaAds(password).catch(() => ({ ok: false, message: "Server tidak merespons." }));
+        setBusy(false);
+        if (result.ok) onUnlocked();
+        else setMessage(result.message ?? "Gagal membuka data.");
+      }}
+      className="flex flex-wrap items-center gap-2 rounded-2xl border bg-card p-4 text-sm shadow-card"
+    >
+      <label htmlFor="meta-ads-password" className="font-medium">
+        Kata sandi admin
+      </label>
+      <input
+        id="meta-ads-password"
+        type="password"
+        autoComplete="current-password"
+        required
+        value={password}
+        onChange={(event) => setPassword(event.target.value)}
+        className="h-9 rounded-lg border bg-background px-3"
+      />
+      <button disabled={busy} className="h-9 rounded-lg bg-primary px-4 font-medium text-white disabled:opacity-60">
+        {busy ? "Memeriksa…" : "Tampilkan data asli"}
+      </button>
+      {message && (
+        <p role="alert" className="text-red-700">
+          {message}
+        </p>
+      )}
+    </form>
   );
 }
 
